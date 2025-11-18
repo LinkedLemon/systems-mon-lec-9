@@ -1,0 +1,11 @@
+Name,HP,Defense,Speed,Type,IsPlayerOption,Description,Attack1Name,Attack1Power,Attack1Accuracy,Attack2Name,Attack2Power,Attack2Accuracy
+FireLizard,50,50,50,Fire,true,An angry orange lizard obsessed with keeping his tail flame lit. Hates water parks.,Attack 1,60,100,Attack 2,60,100
+WaterTurtle,50,50,50,Water,true,A sassy turtle who constantly brags about his shell. Loves swimming hates being called slow.,Attack 1,60,100,Attack 2,60,100
+PlantFrog,50,50,50,Grass,true,A photosynthesizing frog with a permanent leaf hat. Smells like fresh grass.,Attack 1,60,100,Attack 2,60,100
+ElectricMouse,50,50,50,Electric,true,Generates static electricity when nervous. Currently very nervous about everything.,Attack 1,60,100,Attack 2,60,100
+NormalRat,50,50,50,Normal,false,Exceptionally average in every way. Dreams of being special someday.,Attack 1,60,100,Attack 2,60,100
+FlyingBird,50,50,50,Flying,false,Perpetually confused about why it can't learn to swim. Terrible sense of direction.,Attack 1,60,100,Attack 2,60,100
+RockBoulder,50,50,50,Rock,false,Literally just a sentient boulder with arms. Very dense mentally and physically.,Attack 1,60,100,Attack 2,60,100
+RockSnake,50,50,50,Rock,false,A snake made of rocks held together by sheer stubbornness. Afraid of water erosion.,Attack 1,60,100,Attack 2,60,100
+ElectricBuzz,50,50,50,Electric,false,Buzzes constantly. Nobody knows if it's electric energy or just really caffeinated.,Attack 1,60,100,Attack 2,60,100
+WeakEnemy,10,5,5,Normal,false,A pathetically weak enemy. Literally a punching bag for testing.,Weak Hit,10,100,Weak Hit,10,100

@@ -1,0 +1,7 @@
+ItemID,Name,EffectType,EffectValue,Description
+1,Potion,HealHP,20,RESTORES 20 HP
+2,Super Potion,HealHP,50,RESTORES 50 HP
+3,Protein,BoostAttack,5,INCREASES ATTACK BY 5
+4,Iron,BoostDefense,5,INCREASES DEFENSE BY 5
+5,Carbos,BoostSpeed,5,INCREASES SPEED BY 5
+6,HP Up,BoostMaxHP,10,INCREASES MAX HP BY 10

@@ -1,0 +1,10 @@
+Name,HP,Attack,Defense,Speed,Type,IsPlayerOption,Description
+FireLizard,50,50,50,50,Fire,true,An angry orange lizard obsessed with keeping his tail flame lit. Hates water parks.
+WaterTurtle,50,50,50,50,Water,true,A sassy turtle who constantly brags about his shell. Loves swimming hates being called slow.
+PlantFrog,50,50,50,50,Grass,true,A photosynthesizing frog with a permanent leaf hat. Smells like fresh grass.
+ElectricMouse,50,50,50,50,Electric,true,Generates static electricity when nervous. Currently very nervous about everything.
+NormalRat,50,50,50,50,Normal,false,Exceptionally average in every way. Dreams of being special someday.
+FlyingBird,50,50,50,50,Flying,false,Perpetually confused about why it can't learn to swim. Terrible sense of direction.
+RockBoulder,50,50,50,50,Rock,false,Literally just a sentient boulder with arms. Very dense mentally and physically.
+RockSnake,50,50,50,50,Rock,false,A snake made of rocks held together by sheer stubbornness. Afraid of water erosion.
+ElectricBuzz,50,50,50,50,Electric,false,Buzzes constantly. Nobody knows if it's electric energy or just really caffeinated.

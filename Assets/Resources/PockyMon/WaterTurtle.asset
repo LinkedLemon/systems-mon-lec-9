@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7199476976d3a3f4cbb44e5a7c1f9c38, type: 3}
+  m_Name: WaterTurtle
+  m_EditorClassIdentifier: 
+  <PockyManName>k__BackingField: WaterTurtle
+  <MaxHP>k__BackingField: 50
+  <CurrentHP>k__BackingField: 50
+  <Defense>k__BackingField: 50
+  <Speed>k__BackingField: 50
+  <Type>k__BackingField: 2
+  <IsPlayerOption>k__BackingField: 1
+  <Description>k__BackingField: A sassy turtle who constantly brags about his shell.
+    Loves swimming hates being called slow.
+  <Attack1>k__BackingField:
+    <AttackName>k__BackingField: Attack 1
+    <BasePower>k__BackingField: 60
+    <Accuracy>k__BackingField: 100
+  <Attack2>k__BackingField:
+    <AttackName>k__BackingField: Attack 2
+    <BasePower>k__BackingField: 60
+    <Accuracy>k__BackingField: 100
